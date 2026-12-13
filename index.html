@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relevo Talento | Reclutamiento a la medida de tu empresa en la Ciudad de México</title>
+<meta name="description" content="Reclutamiento directo para empresas en la Ciudad de México. Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes.">
+<meta name="theme-color" content="#0B1F4D">
+<link rel="canonical" href="https://relevotalento.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Relevo Talento">
+<meta property="og:title" content="Relevo Talento | Reclutamiento a la medida de tu empresa">
+<meta property="og:description" content="Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en la Ciudad de México.">
+<meta property="og:url" content="https://relevotalento.com/">
+<meta property="og:image" content="https://relevotalento.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Relevo Talento | Reclutamiento a la medida de tu empresa">
+<meta name="twitter:description" content="Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en la Ciudad de México.">
+<meta name="twitter:image" content="https://relevotalento.com/assets/og-image.png">
+
+<link rel="preload" href="assets/fonts/PlusJakartaSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Plus Jakarta Sans";src:url("assets/fonts/PlusJakartaSans-var.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+:root{--navy:#0B1F4D;--blue:#1F6FEB;--light:#8FC3FF;--sky:#E6F0FD;--gray:#5A6472;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:500;font-size:19px;line-height:1.6;color:var(--navy);background:var(--white)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 34px;border-radius:999px;font-weight:700;font-size:18px;text-decoration:none;background:var(--blue);color:var(--white);transition:background .15s}
+.btn:hover{background:#1a5fd0}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--light);outline-offset:3px}
+.btn.sm{min-height:48px;padding:0 24px;font-size:17px}
+.btn.navy{background:var(--navy)}
+.btn.navy:hover{background:#132c66}
+.btn.ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+
+header{background:var(--white);border-bottom:1px solid #E8ECF2}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:88px;gap:16px}
+header img{height:62px;width:auto;margin-left:-15px}
+
+.hero{background:var(--navy);color:var(--white);padding:120px 0 128px;text-align:center}
+.hero h1{font-weight:800;font-size:clamp(38px,6.4vw,64px);line-height:1.1;letter-spacing:-.025em;max-width:880px;margin:0 auto}
+.hero p{font-size:clamp(19px,2.4vw,23px);color:#D5E6FB;max-width:680px;margin:26px auto 44px}
+.hero .loc{display:inline-block;font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--light);margin-bottom:22px}
+
+.sec{padding:112px 0}
+h2{font-weight:800;font-size:clamp(30px,4.4vw,42px);line-height:1.15;letter-spacing:-.02em;text-align:center}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:72px;list-style:none}
+.step{text-align:center}
+.step i{display:inline-flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:50%;background:var(--sky);color:var(--blue);font-style:normal;font-weight:800;font-size:24px;margin-bottom:26px}
+.step p{font-size:21px;line-height:1.45;font-weight:600;max-width:280px;margin:0 auto}
+
+.sec.sky{background:#F4F8FE}
+.chips{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:52px}
+.crow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.chips span{background:var(--white);border:1px solid #D9E5F6;padding:13px 26px;border-radius:999px;font-weight:600;font-size:19px;color:var(--navy)}
+
+.contact{background:var(--blue);color:var(--white);text-align:center;padding:104px 0}
+.contact h2{color:var(--white)}
+.contact p{font-size:21px;margin:18px 0 40px;color:#EAF2FE}
+.contact .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+footer{background:var(--navy);color:#D5E6FB;padding:56px 0 40px}
+footer .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+footer img{height:60px;width:auto;margin-left:-18px}
+footer .info{font-size:18px;line-height:1.6;text-align:right}
+footer .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:36px;padding-top:22px;border-top:1px solid rgba(143,195,255,.22);font-size:17px;color:var(--light)}
+footer .bottom a{text-decoration:underline;text-underline-offset:3px}
+
+@media(max-width:760px){
+ body{font-size:17px}
+ header .wrap{height:74px}
+ header img{height:52px;margin-left:-13px}
+ .hero{padding:76px 0 84px}
+ .sec{padding:76px 0}
+ .steps{grid-template-columns:1fr;gap:44px;margin-top:52px}
+ .step p{font-size:19px}
+ .contact{padding:72px 0}
+ .btn{width:100%}
+ header .btn{width:auto}
+ footer .info{text-align:left}
+ footer img{height:52px;margin-left:-15px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a href="#inicio" aria-label="Relevo Talento, inicio"><img src="assets/logo/RelevoTalento_logo_principal.svg" alt="Relevo Talento" width="684" height="140"></a>
+  <a class="btn sm navy" href="#contacto">Contáctanos</a>
+ </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+ <div class="wrap">
+  <h1>Reclutamiento a la medida de tu empresa</h1>
+  <p>Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en la Ciudad de México.</p>
+  <!-- WHATSAPP -->
+ </div>
+</section>
+
+<section class="sec" id="como-trabajamos">
+ <div class="wrap">
+  <h2>Cómo trabajamos</h2>
+  <ol class="steps">
+   <li class="step"><i>1</i><p>Nos cuentas qué necesitas: puesto, perfil y zona.</p></li>
+   <li class="step"><i>2</i><p>Adaptamos la búsqueda y filtramos candidatos.</p></li>
+   <li class="step"><i>3</i><p>Tú entrevistas y eliges.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="sec sky" id="sectores">
+ <div class="wrap">
+  <h2>Trabajamos con empresas de todo tipo</h2>
+  <div class="chips">
+   <div class="crow"><span>Cadenas</span><span>Restaurantes</span><span>Almacenes</span><span>Logística</span></div>
+   <div class="crow"><span>Call centers</span><span>Seguridad</span><span>Limpieza</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contacto">
+ <div class="wrap">
+  <h2>¿Buscas cubrir vacantes?</h2>
+  <p>Cuéntanos qué necesitas y te respondemos.</p>
+  <div class="cta">
+   <!-- WHATSAPP -->
+   <a class="btn ghost" href="mailto:alejandrog@relevotalento.com">Escríbenos por correo</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="top">
+   <img src="assets/logo/RelevoTalento_logo_invertido_transparente.svg" alt="Relevo Talento" width="684" height="140">
+   <div class="info">relevotalento.com<br>Ciudad de México</div>
+  </div>
+  <div class="bottom">
+   <span>© 2026 Relevo Talento</span>
+   <!-- AVISO DE PRIVACIDAD: enlace quitado temporalmente hasta que exista el aviso. -->
+  </div>
+ </div>
+</footer>
+
+</body>
+</html>
