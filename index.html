@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Relevo Talento | Reclutamiento a la medida de tu empresa en la Ciudad de México</title>
-<meta name="description" content="Reclutamiento directo para empresas en la Ciudad de México. Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes.">
+<title>Relevo Talento | Reclutamiento a la medida de tu empresa en todo México</title>
+<meta name="description" content="Reclutamiento directo a la medida de tu empresa. Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en todo México.">
 <meta name="theme-color" content="#0B1F4D">
 <link rel="canonical" href="https://relevotalento.com/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -15,14 +15,14 @@
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="Relevo Talento">
 <meta property="og:title" content="Relevo Talento | Reclutamiento a la medida de tu empresa">
-<meta property="og:description" content="Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en la Ciudad de México.">
+<meta property="og:description" content="Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en todo México.">
 <meta property="og:url" content="https://relevotalento.com/">
 <meta property="og:image" content="https://relevotalento.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Relevo Talento | Reclutamiento a la medida de tu empresa">
-<meta name="twitter:description" content="Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en la Ciudad de México.">
+<meta name="twitter:description" content="Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en todo México.">
 <meta name="twitter:image" content="https://relevotalento.com/assets/og-image.png">
 
 <link rel="preload" href="assets/fonts/PlusJakartaSans-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,45 +31,74 @@
 :root{--navy:#0B1F4D;--blue:#1F6FEB;--light:#8FC3FF;--sky:#E6F0FD;--gray:#5A6472;--white:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:500;font-size:19px;line-height:1.6;color:var(--navy);background:var(--white)}
-img{display:block;max-width:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:500;font-size:19px;line-height:1.6;color:var(--navy);background:var(--white);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
 a{color:inherit}
+ul,ol{list-style:none}
 .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 24px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 34px;border-radius:999px;font-weight:700;font-size:18px;text-decoration:none;background:var(--blue);color:var(--white);transition:background .15s}
 .btn:hover{background:#1a5fd0}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--light);outline-offset:3px}
+.btn:focus-visible,a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid var(--light);outline-offset:3px}
 .btn.sm{min-height:48px;padding:0 24px;font-size:17px}
 .btn.navy{background:var(--navy)}
 .btn.navy:hover{background:#132c66}
-.btn.ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
-.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.btn.white{background:#fff;color:var(--navy)}
+.btn.white:hover{background:var(--sky)}
+.btn.ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
 
-header{background:var(--white);border-bottom:1px solid #E8ECF2}
+header{background:var(--white);border-bottom:1px solid #E8ECF2;position:sticky;top:0;z-index:20}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:88px;gap:16px}
 header img{height:62px;width:auto;margin-left:-15px}
 
-.hero{background:var(--navy);color:var(--white);padding:120px 0 128px;text-align:center}
+.hero{background:var(--navy);color:var(--white);padding:116px 0 124px;text-align:center}
+.eyebrow{display:inline-block;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--light);margin-bottom:22px}
 .hero h1{font-weight:800;font-size:clamp(38px,6.4vw,64px);line-height:1.1;letter-spacing:-.025em;max-width:880px;margin:0 auto}
-.hero p{font-size:clamp(19px,2.4vw,23px);color:#D5E6FB;max-width:680px;margin:26px auto 44px}
-.hero .loc{display:inline-block;font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--light);margin-bottom:22px}
+.hero p{font-size:clamp(19px,2.4vw,23px);color:#D5E6FB;max-width:700px;margin:26px auto 44px}
 
-.sec{padding:112px 0}
-h2{font-weight:800;font-size:clamp(30px,4.4vw,42px);line-height:1.15;letter-spacing:-.02em;text-align:center}
-
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:72px;list-style:none}
-.step{text-align:center}
-.step i{display:inline-flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:50%;background:var(--sky);color:var(--blue);font-style:normal;font-weight:800;font-size:24px;margin-bottom:26px}
-.step p{font-size:21px;line-height:1.45;font-weight:600;max-width:280px;margin:0 auto}
-
+.sec{padding:104px 0}
 .sec.sky{background:#F4F8FE}
-.chips{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:52px}
-.crow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.chips span{background:var(--white);border:1px solid #D9E5F6;padding:13px 26px;border-radius:999px;font-weight:600;font-size:19px;color:var(--navy)}
+h2{font-weight:800;font-size:clamp(30px,4.4vw,42px);line-height:1.15;letter-spacing:-.02em;text-align:center}
+.lead{text-align:center;color:var(--gray);font-size:20px;margin-top:14px}
 
-.contact{background:var(--blue);color:var(--white);text-align:center;padding:104px 0}
+.car{margin-top:56px;position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:32px}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;background:var(--sky);display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:40px;padding:48px 56px;min-height:380px}
+.slide .art{background:#fff;border-radius:24px;padding:18px}
+.slide .art svg{width:100%;height:auto}
+.slide .n{display:inline-block;font-weight:800;font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.slide h3{font-weight:800;font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.02em}
+.slide p{font-size:21px;color:var(--gray);margin-top:14px}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:28px}
+.ctrl button{appearance:none;border:0;cursor:pointer;font:inherit}
+.arrow{width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center}
+.arrow:hover{background:var(--blue)}
+.arrow svg{width:22px;height:22px}
+.dots{display:flex;gap:10px;align-items:center}
+.dot{width:14px;height:14px;border-radius:50%;background:#C9DDF8;padding:0;transition:width .25s,background .25s}
+.dot[aria-current="true"]{background:var(--blue);width:38px;border-radius:7px}
+
+.marquee{margin-top:56px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mt{display:flex;width:max-content;animation:mq 42s linear infinite}
+.marquee:hover .mt{animation-play-state:paused}
+.mg{display:flex;gap:20px;padding-right:20px}
+.sc{flex:none;width:230px;background:#fff;border:1px solid #D9E5F6;border-radius:28px;padding:30px 20px 26px;text-align:center}
+.sc svg{width:112px;height:112px;margin:0 auto 18px;background:var(--sky);border-radius:50%;padding:16px}
+.sc b{font-weight:800;font-size:21px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.contact{position:relative;color:var(--white);text-align:center;padding:112px 0;background:var(--navy) url("assets/ciudad-de-mexico.jpg") center/cover no-repeat;isolation:isolate}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,rgba(11,31,77,.90),rgba(11,31,77,.74) 45%,rgba(11,31,77,.88))}
 .contact h2{color:var(--white)}
-.contact p{font-size:21px;margin:18px 0 40px;color:#EAF2FE}
+.contact .lead{color:#E3EEFC;margin-bottom:44px}
+.person{display:flex;flex-direction:column;align-items:center;gap:6px;margin-bottom:40px}
+.person img{width:196px;height:196px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.9);margin-bottom:12px}
+.person b{font-weight:800;font-size:28px;line-height:1.2}
+.person span{font-size:19px;color:var(--light);font-weight:600}
 .contact .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cdata{margin-top:36px;font-size:19px;line-height:1.8;color:#E3EEFC}
+.cdata a{font-weight:700;color:#fff;text-decoration:none;border-bottom:2px solid rgba(143,195,255,.6)}
 
 footer{background:var(--navy);color:#D5E6FB;padding:56px 0 40px}
 footer .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
@@ -78,19 +107,37 @@ footer .info{font-size:18px;line-height:1.6;text-align:right}
 footer .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:36px;padding-top:22px;border-top:1px solid rgba(143,195,255,.22);font-size:17px;color:var(--light)}
 footer .bottom a{text-decoration:underline;text-underline-offset:3px}
 
+@media(max-width:860px){
+ .slide{grid-template-columns:1fr;gap:26px;padding:28px 24px 34px;min-height:0;text-align:center}
+ .slide .art{max-width:420px;margin:0 auto;width:100%}
+}
 @media(max-width:760px){
  body{font-size:17px}
  header .wrap{height:74px}
  header img{height:52px;margin-left:-13px}
- .hero{padding:76px 0 84px}
- .sec{padding:76px 0}
- .steps{grid-template-columns:1fr;gap:44px;margin-top:52px}
- .step p{font-size:19px}
- .contact{padding:72px 0}
- .btn{width:100%}
- header .btn{width:auto}
+ .hero{padding:72px 0 80px}
+ .sec{padding:72px 0}
+ .car{margin-top:40px}
+ .track{border-radius:26px}
+ .slide p{font-size:18px}
+ .lead{font-size:18px}
+ .marquee{margin-top:40px}
+ .sc{width:190px;padding:24px 14px 22px}
+ .sc svg{width:96px;height:96px;padding:14px}
+ .sc b{font-size:19px}
+ .contact{padding:76px 0}
+ .contact .btn{width:100%}
+ .person img{width:176px;height:176px}
+ .btn.sm{padding:0 20px}
  footer .info{text-align:left}
  footer img{height:52px;margin-left:-15px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .mt{animation:none}
+ .marquee{overflow-x:auto;-webkit-mask-image:none;mask-image:none;scrollbar-width:thin}
+ .mg[aria-hidden="true"]{display:none}
+ .dot{transition:none}
 }
 </style>
 </head>
@@ -106,29 +153,85 @@ footer .bottom a{text-decoration:underline;text-underline-offset:3px}
 <main id="inicio">
 <section class="hero">
  <div class="wrap">
+  <span class="eyebrow">Servicio en todo México</span>
   <h1>Reclutamiento a la medida de tu empresa</h1>
-  <p>Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en la Ciudad de México.</p>
-  <a class="btn" href="https://wa.me/524492590943?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20reclutamiento%20de%20Relevo%20Talento" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+  <p>Nos adaptamos a lo que necesita cada cliente para cubrir sus vacantes en todo México.</p>
+  <a class="btn" href="https://wa.me/524492590943">Escríbenos por WhatsApp</a>
  </div>
 </section>
 
 <section class="sec" id="como-trabajamos">
  <div class="wrap">
   <h2>Cómo trabajamos</h2>
-  <ol class="steps">
-   <li class="step"><i>1</i><p>Nos cuentas qué necesitas: puesto, perfil y zona.</p></li>
-   <li class="step"><i>2</i><p>Adaptamos la búsqueda y filtramos candidatos.</p></li>
-   <li class="step"><i>3</i><p>Tú entrevistas y eliges.</p></li>
-  </ol>
+  <div class="car" id="car" role="region" aria-roledescription="carrusel" aria-label="Cómo trabajamos">
+   <div class="track" id="track" tabindex="0">
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="Paso 1 de 3">
+     <div class="art"><svg viewBox="30 15 340 280" role="img" aria-label="Ilustración: una solicitud con puesto, perfil y zona" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-24 0)">
+<rect x="70" y="40" width="190" height="230" rx="18" fill="#fff" stroke="#D9E5F6" stroke-width="2"/>
+<rect x="70" y="40" width="190" height="52" rx="18" fill="#0B1F4D"/><rect x="70" y="70" width="190" height="22" fill="#0B1F4D"/>
+<rect x="92" y="58" width="70" height="12" rx="6" fill="#8FC3FF"/>
+<g><rect x="92" y="112" width="34" height="34" rx="10" fill="#E6F0FD"/><rect x="104" y="124" width="10" height="10" rx="3" fill="#1F6FEB"/><rect x="138" y="118" width="96" height="10" rx="5" fill="#0B1F4D"/><rect x="138" y="136" width="60" height="8" rx="4" fill="#8FC3FF"/></g>
+<g><rect x="92" y="160" width="34" height="34" rx="10" fill="#E6F0FD"/><circle cx="109" cy="173" r="6" fill="#1F6FEB"/><path d="M99 188 a10 8 0 0 1 20 0z" fill="#1F6FEB"/><rect x="138" y="166" width="84" height="10" rx="5" fill="#0B1F4D"/><rect x="138" y="184" width="100" height="8" rx="4" fill="#8FC3FF"/></g>
+<g><rect x="92" y="208" width="34" height="34" rx="10" fill="#E6F0FD"/><path d="M109 217 a9 9 0 0 1 9 9 c0 7 -9 15 -9 15 s-9 -8 -9 -15 a9 9 0 0 1 9 -9z" fill="#1F6FEB"/><circle cx="109" cy="226" r="3.5" fill="#fff"/><rect x="138" y="214" width="70" height="10" rx="5" fill="#0B1F4D"/><rect x="138" y="232" width="90" height="8" rx="4" fill="#8FC3FF"/></g>
+<g transform="translate(262 62)"><path d="M0 0 h96 a16 16 0 0 1 16 16 v40 a16 16 0 0 1 -16 16 h-52 l-24 22 v-22 h-20 a16 16 0 0 1 -16 -16 v-40 a16 16 0 0 1 16 -16z" fill="#1F6FEB"/>
+<circle cx="32" cy="36" r="6" fill="#fff"/><circle cx="56" cy="36" r="6" fill="#fff"/><circle cx="80" cy="36" r="6" fill="#fff"/></g>
+<g transform="translate(320 220) scale(1.5)"><circle cx="0" cy="-14" r="11" fill="#0B1F4D"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#0B1F4D"/></g>
+</g></svg></div>
+     <div><span class="n">Paso 1</span><h3>Nos cuentas qué necesitas</h3><p>Puesto, perfil y demás requerimientos.</p></div>
+    </div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="Paso 2 de 3">
+     <div class="art"><svg viewBox="30 15 340 280" role="img" aria-label="Ilustración: un embudo que filtra candidatos" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(90 52) scale(1.05)"><circle cx="0" cy="-14" r="11" fill="#C9DDF8"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#C9DDF8"/></g><g transform="translate(145 52) scale(1.05)"><circle cx="0" cy="-14" r="11" fill="#8FC3FF"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#8FC3FF"/></g><g transform="translate(200 52) scale(1.05)"><circle cx="0" cy="-14" r="11" fill="#C9DDF8"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#C9DDF8"/></g><g transform="translate(255 52) scale(1.05)"><circle cx="0" cy="-14" r="11" fill="#8FC3FF"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#8FC3FF"/></g><g transform="translate(310 52) scale(1.05)"><circle cx="0" cy="-14" r="11" fill="#C9DDF8"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#C9DDF8"/></g>
+<path d="M70 100 h260 l-98 66 v40 h-64 v-40 z" fill="#0B1F4D"/>
+<path d="M70 100 h260 l-10 9 h-240z" fill="#1F6FEB"/>
+<g transform="translate(150 262)"><g transform="translate(0 0) scale(1.15)"><circle cx="0" cy="-14" r="11" fill="#1F6FEB"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#1F6FEB"/></g><g transform="translate(26 -22)"><circle r="13" fill="#1F6FEB"/><path d="M-5.8500000000000005 0.26 l3.9 4.16 l8.06 -8.58" fill="none" stroke="#fff" stroke-width="2.86" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="translate(250 262)"><g transform="translate(0 0) scale(1.15)"><circle cx="0" cy="-14" r="11" fill="#1F6FEB"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#1F6FEB"/></g><g transform="translate(26 -22)"><circle r="13" fill="#1F6FEB"/><path d="M-5.8500000000000005 0.26 l3.9 4.16 l8.06 -8.58" fill="none" stroke="#fff" stroke-width="2.86" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg></div>
+     <div><span class="n">Paso 2</span><h3>Buscamos a tus candidatos</h3><p>Hacemos la búsqueda, pedimos documentos y filtramos candidatos.</p></div>
+    </div>
+    <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="Paso 3 de 3">
+     <div class="art"><svg viewBox="30 15 340 280" role="img" aria-label="Ilustración: candidatos listos enviados a tu empresa" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(66 78)"><g transform="translate(0 0) scale(1.9)"><circle cx="0" cy="-14" r="11" fill="#1F6FEB"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#1F6FEB"/></g><g transform="translate(28 -22)"><circle r="15" fill="#1F6FEB"/><path d="M-6.75 0.3 l4.5 4.8 l9.3 -9.9" fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="translate(66 200)"><g transform="translate(0 0) scale(1.9)"><circle cx="0" cy="-14" r="11" fill="#0B1F4D"/><path d="M-20 18 a20 20 0 0 1 40 0 z" fill="#0B1F4D"/></g><g transform="translate(28 -22)"><circle r="15" fill="#1F6FEB"/><path d="M-6.75 0.3 l4.5 4.8 l9.3 -9.9" fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+
+<rect x="150" y="34" width="70" height="8" rx="4" fill="#8FC3FF" opacity="0"/>
+<g transform="translate(150 40)">
+<path d="M0 22 L78 0 L56 70 L40 46 Z" fill="#1F6FEB"/>
+<path d="M40 46 L78 0 L44 52 Z" fill="#0B1F4D"/>
+</g>
+<path d="M152 118 q30 22 70 10" fill="none" stroke="#8FC3FF" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 14"/>
+<rect x="250" y="96" width="110" height="164" rx="6" fill="#fff" stroke="#D9E5F6" stroke-width="2"/>
+<rect x="250" y="96" width="110" height="30" rx="6" fill="#0B1F4D"/><rect x="250" y="114" width="110" height="12" fill="#0B1F4D"/>
+<rect x="268" y="140" width="24" height="24" rx="3" fill="#E6F0FD"/><rect x="318" y="140" width="24" height="24" rx="3" fill="#E6F0FD"/>
+<rect x="268" y="176" width="24" height="24" rx="3" fill="#E6F0FD"/><rect x="318" y="176" width="24" height="24" rx="3" fill="#E6F0FD"/>
+<path d="M288 260 v-38 a17 17 0 0 1 34 0 v38 z" fill="#1F6FEB"/>
+<g transform="translate(346 96)"><circle r="18" fill="#1F6FEB"/><path d="M-8.1 0.36 l5.3999999999999995 5.76 l11.16 -11.88" fill="none" stroke="#fff" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="30" y="272" width="340" height="8" rx="4" fill="#8FC3FF" opacity=".55"/>
+</svg></div>
+     <div><span class="n">Paso 3</span><h3>Recibes candidatos listos</h3><p>Te mandamos a los candidatos listos para entrar a trabajar.</p></div>
+    </div>
+   </div>
+   <div class="ctrl">
+    <button class="arrow" id="prev" type="button" aria-label="Paso anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="dots" id="dots">
+     <button class="dot" type="button" aria-label="Ir al paso 1" aria-current="true"></button>
+     <button class="dot" type="button" aria-label="Ir al paso 2"></button>
+     <button class="dot" type="button" aria-label="Ir al paso 3"></button>
+    </div>
+    <button class="arrow" id="next" type="button" aria-label="Paso siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+   </div>
+  </div>
  </div>
 </section>
 
 <section class="sec sky" id="sectores">
  <div class="wrap">
   <h2>Trabajamos con empresas de todo tipo</h2>
-  <div class="chips">
-   <div class="crow"><span>Cadenas</span><span>Restaurantes</span><span>Almacenes</span><span>Logística</span></div>
-   <div class="crow"><span>Call centers</span><span>Seguridad</span><span>Limpieza</span></div>
+ </div>
+ <div class="marquee" aria-label="Sectores con los que trabajamos">
+  <div class="mt">
+   <ul class="mg"><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="22" y="52" width="76" height="52" rx="4" fill="#fff"/><path d="M16 52 l8 -28 h72 l8 28 z" fill="#1F6FEB"/><path d="M16 52 h88 a11 11 0 0 1 -22 0 a11 11 0 0 1 -22 0 a11 11 0 0 1 -22 0 a11 11 0 0 1 -22 0z" fill="#0B1F4D"/><rect x="48" y="72" width="24" height="32" rx="3" fill="#8FC3FF"/><rect x="28" y="70" width="14" height="16" rx="2" fill="#E6F0FD"/><rect x="78" y="70" width="14" height="16" rx="2" fill="#E6F0FD"/></svg><b>Cadenas</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M18 80 a42 42 0 0 1 84 0z" fill="#1F6FEB"/><rect x="54" y="30" width="12" height="10" rx="4" fill="#0B1F4D"/><rect x="12" y="80" width="96" height="9" rx="4.5" fill="#0B1F4D"/><path d="M30 68 a30 30 0 0 1 14 -22" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/><rect x="26" y="96" width="68" height="7" rx="3.5" fill="#8FC3FF"/></svg><b>Restaurantes</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 50 L60 22 l48 28 v54 H12z" fill="#fff"/><path d="M12 50 L60 22 l48 28" fill="none" stroke="#0B1F4D" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><rect x="30" y="58" width="60" height="46" rx="3" fill="#1F6FEB"/><g stroke="#fff" stroke-width="4" opacity=".75"><path d="M30 70h60M30 82h60M30 94h60"/></g><rect x="12" y="104" width="96" height="6" rx="3" fill="#0B1F4D"/></svg><b>Almacenes</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="34" width="62" height="50" rx="6" fill="#1F6FEB"/><path d="M70 48 h22 l16 18 v18 h-38z" fill="#0B1F4D"/><path d="M78 54 h11 l9 11 h-20z" fill="#E6F0FD"/><circle cx="32" cy="90" r="12" fill="#0B1F4D"/><circle cx="32" cy="90" r="5" fill="#fff"/><circle cx="88" cy="90" r="12" fill="#0B1F4D"/><circle cx="88" cy="90" r="5" fill="#fff"/><rect x="20" y="46" width="22" height="3.5" rx="2" fill="#fff" opacity=".7"/><rect x="20" y="55" width="34" height="3.5" rx="2" fill="#fff" opacity=".7"/></svg><b>Logística</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M24 66 v-8 a36 36 0 0 1 72 0 v8" fill="none" stroke="#0B1F4D" stroke-width="9" stroke-linecap="round"/><rect x="14" y="60" width="20" height="34" rx="8" fill="#1F6FEB"/><rect x="86" y="60" width="20" height="34" rx="8" fill="#1F6FEB"/><path d="M96 90 q0 18 -26 18" fill="none" stroke="#0B1F4D" stroke-width="6" stroke-linecap="round"/><rect x="52" y="102" width="22" height="12" rx="6" fill="#8FC3FF"/></svg><b>Call centers</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M60 12 l40 14 v30 c0 28 -18 46 -40 54 c-22 -8 -40 -26 -40 -54 v-30z" fill="#0B1F4D"/><path d="M60 22 l30 10 v24 c0 21 -13 35 -30 42 c-17 -7 -30 -21 -30 -42 v-24z" fill="#1F6FEB"/><path d="M44 58 l12 13 l22 -24" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Seguridad</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="34" y="56" width="42" height="52" rx="10" fill="#1F6FEB"/><rect x="42" y="36" width="26" height="22" rx="5" fill="#0B1F4D"/><path d="M50 36 v-10 h30 l10 8" fill="none" stroke="#0B1F4D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><g fill="#8FC3FF"><circle cx="100" cy="30" r="4"/><circle cx="108" cy="44" r="3"/><circle cx="94" cy="46" r="3"/></g><rect x="43" y="72" width="24" height="5" rx="2.5" fill="#fff" opacity=".7"/><rect x="43" y="84" width="16" height="5" rx="2.5" fill="#fff" opacity=".7"/></svg><b>Limpieza</b></li></ul>
+   <ul class="mg" aria-hidden="true"><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="22" y="52" width="76" height="52" rx="4" fill="#fff"/><path d="M16 52 l8 -28 h72 l8 28 z" fill="#1F6FEB"/><path d="M16 52 h88 a11 11 0 0 1 -22 0 a11 11 0 0 1 -22 0 a11 11 0 0 1 -22 0 a11 11 0 0 1 -22 0z" fill="#0B1F4D"/><rect x="48" y="72" width="24" height="32" rx="3" fill="#8FC3FF"/><rect x="28" y="70" width="14" height="16" rx="2" fill="#E6F0FD"/><rect x="78" y="70" width="14" height="16" rx="2" fill="#E6F0FD"/></svg><b>Cadenas</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M18 80 a42 42 0 0 1 84 0z" fill="#1F6FEB"/><rect x="54" y="30" width="12" height="10" rx="4" fill="#0B1F4D"/><rect x="12" y="80" width="96" height="9" rx="4.5" fill="#0B1F4D"/><path d="M30 68 a30 30 0 0 1 14 -22" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/><rect x="26" y="96" width="68" height="7" rx="3.5" fill="#8FC3FF"/></svg><b>Restaurantes</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 50 L60 22 l48 28 v54 H12z" fill="#fff"/><path d="M12 50 L60 22 l48 28" fill="none" stroke="#0B1F4D" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><rect x="30" y="58" width="60" height="46" rx="3" fill="#1F6FEB"/><g stroke="#fff" stroke-width="4" opacity=".75"><path d="M30 70h60M30 82h60M30 94h60"/></g><rect x="12" y="104" width="96" height="6" rx="3" fill="#0B1F4D"/></svg><b>Almacenes</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="34" width="62" height="50" rx="6" fill="#1F6FEB"/><path d="M70 48 h22 l16 18 v18 h-38z" fill="#0B1F4D"/><path d="M78 54 h11 l9 11 h-20z" fill="#E6F0FD"/><circle cx="32" cy="90" r="12" fill="#0B1F4D"/><circle cx="32" cy="90" r="5" fill="#fff"/><circle cx="88" cy="90" r="12" fill="#0B1F4D"/><circle cx="88" cy="90" r="5" fill="#fff"/><rect x="20" y="46" width="22" height="3.5" rx="2" fill="#fff" opacity=".7"/><rect x="20" y="55" width="34" height="3.5" rx="2" fill="#fff" opacity=".7"/></svg><b>Logística</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M24 66 v-8 a36 36 0 0 1 72 0 v8" fill="none" stroke="#0B1F4D" stroke-width="9" stroke-linecap="round"/><rect x="14" y="60" width="20" height="34" rx="8" fill="#1F6FEB"/><rect x="86" y="60" width="20" height="34" rx="8" fill="#1F6FEB"/><path d="M96 90 q0 18 -26 18" fill="none" stroke="#0B1F4D" stroke-width="6" stroke-linecap="round"/><rect x="52" y="102" width="22" height="12" rx="6" fill="#8FC3FF"/></svg><b>Call centers</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M60 12 l40 14 v30 c0 28 -18 46 -40 54 c-22 -8 -40 -26 -40 -54 v-30z" fill="#0B1F4D"/><path d="M60 22 l30 10 v24 c0 21 -13 35 -30 42 c-17 -7 -30 -21 -30 -42 v-24z" fill="#1F6FEB"/><path d="M44 58 l12 13 l22 -24" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Seguridad</b></li><li class="sc"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="34" y="56" width="42" height="52" rx="10" fill="#1F6FEB"/><rect x="42" y="36" width="26" height="22" rx="5" fill="#0B1F4D"/><path d="M50 36 v-10 h30 l10 8" fill="none" stroke="#0B1F4D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><g fill="#8FC3FF"><circle cx="100" cy="30" r="4"/><circle cx="108" cy="44" r="3"/><circle cx="94" cy="46" r="3"/></g><rect x="43" y="72" width="24" height="5" rx="2.5" fill="#fff" opacity=".7"/><rect x="43" y="84" width="16" height="5" rx="2.5" fill="#fff" opacity=".7"/></svg><b>Limpieza</b></li></ul>
   </div>
  </div>
 </section>
@@ -136,11 +239,17 @@ footer .bottom a{text-decoration:underline;text-underline-offset:3px}
 <section class="contact" id="contacto">
  <div class="wrap">
   <h2>¿Buscas cubrir vacantes?</h2>
-  <p>Cuéntanos qué necesitas y te respondemos.</p>
+  <p class="lead">Cuéntanos qué necesitas y te respondemos.</p>
+  <div class="person">
+   <img src="assets/alejandro.jpg" alt="Alejandro Guzmán" width="416" height="416" loading="lazy">
+   <b>Alejandro Guzmán</b>
+   <span>Director General · Relevo Talento</span>
+  </div>
   <div class="cta">
-   <a class="btn" style="background:#fff;color:#0B1F4D" href="https://wa.me/524492590943?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20reclutamiento%20de%20Relevo%20Talento" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+   <a class="btn white" href="https://wa.me/524492590943">Escríbenos por WhatsApp</a>
    <a class="btn ghost" href="mailto:alejandrog@relevotalento.com">Escríbenos por correo</a>
   </div>
+  <p class="cdata">WhatsApp: <a href="https://wa.me/524492590943">449 259 0943</a><br><a href="mailto:alejandrog@relevotalento.com">alejandrog@relevotalento.com</a></p>
  </div>
 </section>
 </main>
@@ -149,14 +258,42 @@ footer .bottom a{text-decoration:underline;text-underline-offset:3px}
  <div class="wrap">
   <div class="top">
    <img src="assets/logo/RelevoTalento_logo_invertido_transparente.svg" alt="Relevo Talento" width="684" height="140">
-   <div class="info">relevotalento.com<br>Ciudad de México</div>
+   <div class="info">relevotalento.com<br>Servicio en todo México</div>
   </div>
   <div class="bottom">
    <span>© 2026 Relevo Talento</span>
-   <!-- AVISO DE PRIVACIDAD: enlace quitado temporalmente hasta que exista el aviso. -->
+   <!-- DEPLOYER: el aviso de privacidad aún no existe. Crea la página (p. ej. aviso-de-privacidad.html) y cambia href="#" por su ruta antes de publicar. -->
+   <a href="#">Aviso de privacidad</a>
   </div>
  </div>
 </footer>
 
+<script>
+/* Carrusel de pasos: avance automático, flechas, puntos y deslizar. Sin JS sigue siendo un carril deslizable. */
+(function(){
+ var track=document.getElementById('track'),dots=[].slice.call(document.querySelectorAll('#dots .dot')),
+ n=dots.length,reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,timer=null,paused=false;
+ function idx(){return Math.round(track.scrollLeft/track.clientWidth)}
+ function go(i){i=(i+n)%n;track.scrollTo({left:i*track.clientWidth,behavior:reduce?'auto':'smooth'})}
+ function mark(){var i=idx();dots.forEach(function(d,k){if(k===i)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')})}
+ track.addEventListener('scroll',function(){window.requestAnimationFrame(mark)},{passive:true});
+ dots.forEach(function(d,k){d.addEventListener('click',function(){go(k);restart()})});
+ document.getElementById('prev').addEventListener('click',function(){go(idx()-1);restart()});
+ document.getElementById('next').addEventListener('click',function(){go(idx()+1);restart()});
+ track.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(idx()+1);restart()}if(e.key==='ArrowLeft'){go(idx()-1);restart()}});
+ function stop(){if(timer){clearInterval(timer);timer=null}}
+ function start(){if(reduce||timer||paused)return;timer=setInterval(function(){go(idx()+1)},5500)}
+ function restart(){stop();start()}
+ var car=document.getElementById('car');
+ car.addEventListener('mouseenter',function(){paused=true;stop()});
+ car.addEventListener('mouseleave',function(){paused=false;start()});
+ car.addEventListener('focusin',function(){paused=true;stop()});
+ car.addEventListener('focusout',function(){paused=false;start()});
+ track.addEventListener('touchstart',stop,{passive:true});
+ track.addEventListener('touchend',function(){setTimeout(start,4000)},{passive:true});
+ window.addEventListener('resize',function(){track.scrollTo({left:idx()*track.clientWidth,behavior:'auto'})});
+ if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){paused=false;start()}else{paused=true;stop()}})},{threshold:.35}).observe(car)}else{start()}
+})();
+</script>
 </body>
 </html>
